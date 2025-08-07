@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel = "stylesheet" href = "style.css">
+</head>
+<body>
+    <header class = "head">
+    
+  <div class = "head-card">
+            <div class="logo">
+                <img src="img/logo.png" width = "275px" height="225px">
+            </div>
+            <div class = "head-title">
+            <img src = "img/icons8-telegram-50.png" width = "50px" height = "50px">
+            <img src = "img/icons8-whatsapp-60.png" width = "50px" height = "50px">
+            <div class = "head-phone">
+            <a href="#" tel = "+7(922)-725-04-05">+7(922)-725-04-05</a>
+            <a href="#" tel = "+7(912)-798-94-96">+7(912)-798-94-96</a>
+            <a href = "#">avg@grosskrovli.ru</a>
+            </div>
+            <a href ="#">Заказать звонок</a>
+            </div>
+            <button class="burger" onclick="toggleMenu()">
+  <div></div>
+  <div></div>
+  <div></div>
+</button>
+
+<!-- ВЫЕЗЖАЮЩЕЕ МЕНЮ -->
+<div class="burger-menu" id="burgerMenu">
+  <button class="burger-close" onclick="toggleMenu()">✖</button>
+  <div class="head-phone">
+    <a href="#">+7(922)-725-04-05</a>
+    <a href="#">+7(912)-798-94-96</a>
+    <a href="#">avg@grosskrovli.ru</a>
+  </div>
+  <a href="#" class="call-btn">Заказать звонок</a>
+</div>
+        </div>
+    </header>
+    <section class = "start">
+        <div class = "start-card">
+            <div class="start-title">
+                <h1>ЭКСПЕРТЫ ПО КРОВЛЕ</h1>
+                <h2>Монтаж и ремонт плоских кровель</h2>
+                <div class="start-button">
+    <a class="btn btn-primary">Написать</a>
+    <a class="btn btn-secondary">Каталог</a>
+</div>
+            </div>
+            <div class="start-img">
+                <img src = "img/tip.png" width="675px">
+            </div>
+        </div>
+    </section>
+    <header class = "mini-container">
+        <div>
+        <h2>Наши Услуги</h2>
+        </div>
+    </header>
+    <section class = "services">
+        <div class = "service-card">
+            <div class = "services-mini-card">
+                <img src = "img/primer.jpg">
+                <h1>Ремонт битумно-рулонной кровли</h1>
+                <p>Ремонт методом "жидкой бесшовной гидроизоляции". Без демонтажа старого покрытия – без риска протечек во время ремонта.</p>
+            </div>
+             <div class = "services-mini-card">
+                <img src = "img/primer.jpg">
+                <h1>Ремонт битумно-рулонной кровли</h1>
+                <p>Ремонт методом "жидкой бесшовной гидроизоляции". Без демонтажа старого покрытия – без риска протечек во время ремонта.</p>
+            </div>
+             <div class = "services-mini-card">
+                <img src = "img/primer.jpg">
+                <h1>Ремонт битумно-рулонной кровли</h1>
+                <p>Ремонт методом "жидкой бесшовной гидроизоляции". Без демонтажа старого покрытия – без риска протечек во время ремонта.</p>
+            </div>
+             <div class = "services-mini-card">
+                <img src = "img/primer.jpg">
+                <h1>Ремонт битумно-рулонной кровли</h1>
+                <p>Ремонт методом "жидкой бесшовной гидроизоляции". Без демонтажа старого покрытия – без риска протечек во время ремонта.</p>
+            </div>
+        </div>
+    </section>
+   <section class="contact">
+  <div class="contact-container">
+    <div class="contact-info">
+      <h2>Остались вопросы? Мы всегда на связи!</h2>
+      <p>Заполните форму, и наш менеджер свяжется с вами в ближайшее время.</p>
+      <ul>
+        <li><strong>Телефон:</strong> <a href="tel:89046326383">+7(922)-725-04-05</a></li>
+        <li><strong>Телефон:</strong> <a href="tel:89046326383">+7(912)-798-94-96</a></li>
+        <li><strong>Email:</strong> <a href="mailto:citykrep@gmail.com">avg@grosskrovli.ru</a></li>
+      </ul>
+    </div>
+
+    <form class="contact-form" id="contact-form">
+  <input type="text" name="name" placeholder="Ваше имя" required>
+
+  <div class = "contact-div"style="position: relative;">
+     <input class="input-tel" type="tel" name="phone" id="phone" placeholder="+7 (999) 999-99-99" required>
+     <div id="phone-error" style="color: red; font-size: 13px; margin-bottom: 4px; position: absolute; left: 0; bottom: 100%; white-space: nowrap;"></div>
+  </div>
+
+  <textarea name="message" placeholder="Сообщение" required></textarea>
+
+  <div class="privacy">
+    <input type="checkbox" id="privacy" required>
+    <label for="privacy">Я согласен с <a href="#">правилами конфиденциальности</a></label>
+  </div>
+
+  <button type="submit">Связаться с нами</button>
+  <div id="form-response" style="margin-top: 12px; font-size: 16px; color: green;"></div>
+</form>
+  </div>
+</section>
+    <script src="script/burger.js"></script>
+    <script src="script/service.js"></script>
+    <script src="script/contact.js"></script>
+    <script src="script/input.js"></script>
+</body>
+</html>
